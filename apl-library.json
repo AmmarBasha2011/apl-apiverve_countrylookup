@@ -1,20 +1,20 @@
 {
-  "name": "apiverve_countrylookup",
-  "package": "apiverve-countrylookup",
-  "version": "1.0.0",
-  "title": "مكتبة apiverve_countrylookup — مكتبة apiverve_countrylookup للغة APL للغة APL",
-  "description": "مكتبة apiverve_countrylookup للغة APL. كلمات عربية للغة APL تلف حزمة apiverve_countrylookup.",
-  "entry": "apiverve_countrylookup_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "apiverve-countrylookup"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "apiverve_countrylookup"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-apiverve_countrylookup"
+ "name": "apiverve_countrylookup",
+ "package": "apiverve-countrylookup",
+ "version": "1.0.0",
+ "title": "مكتبة apiverve_countrylookup للغة APL",
+ "description": "مكتبة apiverve_countrylookup للغة APL. كلمات عربية للغة APL تلف حزمة apiverve_countrylookup.",
+ "entry": "apiverve_countrylookup_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "apiverve-countrylookup"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "apiverve_countrylookup"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-apiverve_countrylookup"
 }

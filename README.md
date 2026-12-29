@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة apiverve_countrylookup للغة APL
 
 مكتبة apiverve_countrylookup للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `apiverve_countrylookup`.
